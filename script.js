@@ -1,11 +1,19 @@
 /* SmartExam shared helpers + registration page logic */
 const KEYS = { cfg: 'smartexam_config', sess: 'smartexam_session', stu: 'smartexam_student', done: 'smartexam_done' };
 const DEFAULTS = {
-  name: 'Basic Java Assessment',
-  instructions: '1. Answer every question in the embedded form and press Submit before time ends.\n2. The exam runs in fullscreen. Leaving fullscreen or switching tabs is recorded as a violation.\n3. If you leave the exam screen you have 15 seconds to come back, or the exam is closed.\n4. After you press Submit in the form, the exam closes automatically.\n5. Do not refresh or close this page during the exam.',
-  formUrl: 'https://docs.google.com/forms/d/1xowLDYRJgt_JugL9Ma3mOIZZmKYX0WNXbeUskRsplJU/viewform?embedded=true',
-  duration: 60, start: '', end: '', password: '', graceSeconds: 15, autoFinish: true,
-  fullscreen: true, tabDetect: true, maxViolations: 3, action: 'limit'
+  "name": "Aptitude",
+  "instructions": "1. Answer every question in the embedded form and press Submit before time ends.\n2. The exam runs in fullscreen. Leaving fullscreen or switching tabs is recorded as a violation.\n3. If you leave the exam screen you have 15 seconds to come back, or the exam is closed.\n4. After you press Submit in the form, the exam closes automatically.\n5. Do not refresh or close this page during the exam.",
+  "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeSR7NA266S_O-ZnC6vgAPz4LC3K_glU4_aslx1OUJanuErmg/viewform?embedded=true",
+  "duration": 3,
+  "start": "2026-11-26T16:41",
+  "end": "2026-11-26T17:58",
+  "password": "apti123",
+  "graceSeconds": 10,
+  "autoFinish": true,
+  "fullscreen": true,
+  "tabDetect": true,
+  "maxViolations": 3,
+  "action": "limit"
 };
 function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
 function save(k, v) { localStorage.setItem(k, JSON.stringify(v)); }
